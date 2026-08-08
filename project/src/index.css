@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg font-bold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-gold {
+    @apply btn bg-kuning text-ink hover:bg-kuning-300 active:scale-[0.98] focus-visible:ring-kuning-300 shadow-sm;
+  }
+  .btn-red {
+    @apply btn bg-merah text-white hover:bg-merah-500 active:scale-[0.98] focus-visible:ring-merah-300 shadow-sm;
+  }
+  .btn-green {
+    @apply btn bg-hijau text-white hover:bg-hijau-400 active:scale-[0.98] focus-visible:ring-hijau-300 shadow-sm;
+  }
+  .btn-navy {
+    @apply btn bg-ink text-white hover:bg-ink/85 active:scale-[0.98] focus-visible:ring-ink/40 shadow-sm;
+  }
+  .btn-outline {
+    @apply btn border border-ink/15 bg-white text-ink hover:bg-merah-50 focus-visible:ring-merah-200;
+  }
+  .btn-ghost {
+    @apply btn text-ink hover:bg-merah-50 focus-visible:ring-merah-200;
+  }
+  .card {
+    @apply rounded-lg bg-white shadow-card;
+  }
+  .input {
+    @apply w-full rounded-lg border border-ink/15 bg-white px-3.5 py-2.5 text-ink placeholder:text-ink/40 transition focus:border-hijau-400 focus:outline-none focus:ring-2 focus:ring-hijau-200;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-ink/80;
+  }
+  .section-title {
+    @apply text-3xl font-extrabold tracking-tight text-ink md:text-4xl;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-bold;
+  }
+}
+
+/* Decorative wave divider */
+.wave-divider {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 40 C 150 80, 300 0, 450 40 C 600 80, 750 0, 900 40 C 1050 80, 1200 0, 1200 40 L 1200 80 L 0 80 Z' fill='%231B7340' opacity='0.15'/%3E%3C/svg%3E");
+  background-size: 1200px 80px;
+  background-repeat: repeat-x;
+}
+
+/* Subtle river wave background pattern */
+.river-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 40 Q 20 30 40 40 T 80 40' stroke='%231B7340' stroke-width='1' fill='none' opacity='0.06'/%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+/* Pacu Jalur stripe accent (red-yellow-green) */
+.pacu-stripe {
+  background: linear-gradient(90deg, #C8102E 0%, #C8102E 33%, #F5B041 33%, #F5B041 66%, #1B7340 66%, #1B7340 100%);
+}
